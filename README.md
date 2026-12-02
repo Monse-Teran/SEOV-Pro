@@ -196,15 +196,18 @@ Los cambios se documentan mediante commits descriptivos que permiten identificar
 
 El repositorio incorpora un archivo `.gitignore` para excluir archivos temporales, dependencias locales y variables de entorno.
 
-No deben publicarse contraseñas, tokens de acceso, claves privadas ni otros secretos.
 
 ## 13. Integrantes y contribuciones
 
 **Integrantes:** 
 Lopez Teran Monserrat
+
+
 Garcia Ramirez Saul Maximiliano
 
 Grupo: 3CV3
+
+Unidad de Aprendizaje: Paradigmas de Programacion
 
 ## 14. Estado del proyecto
 
